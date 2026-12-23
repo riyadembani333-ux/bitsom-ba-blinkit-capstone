@@ -95,7 +95,7 @@ def load_and_clean():
     df["evening_peak"] = (df["band"] == "Evening").astype(int)
 
     # Collect all 22 required keys in the exact order specified
-    results = {s
+    results = {
         "raw_rows": raw_rows,
         "duplicate_rows": duplicate_rows,
         "rows_after_dedupe": rows_after_dedupe,
